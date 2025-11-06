@@ -1,0 +1,16 @@
+import random
+
+a=( "stone", "paper","scissor",)
+b=random.choice(a)
+
+c=input("enter your choice: ")
+print("comuter choice",b)
+if c==b:
+    print("its a draw")
+elif (c=="stone" and b=="scissor" or c=="scissor" and b=="paper" or c=="paper" and b=="stone"):
+    print("you won",c)
+elif (c=="scissor" and b=="stone" or c=="paper" and b=="scissor" or c=="stone" and b=="paper"):
+    print("computer won",b)
+else:
+               print("start the game")
+
